@@ -4,6 +4,8 @@
 >
 > ### 👉 Get it free at **[tomsparkbox.com](https://tomsparkbox.com)**
 >
+> SparkBox also has its own page on GitHub: **[loponai/sparkbox-home-server](https://github.com/loponai/sparkbox-home-server)** (what it installs, where it runs and how to get it).
+>
 > _Built by [Tom Spark Reviews](https://youtube.com/@TomSparkReviews)._
 
 ---
